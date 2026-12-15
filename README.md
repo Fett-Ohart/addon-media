@@ -17,11 +17,11 @@ number so they stay in order.
 
 Use the raw address of the file:
 
-    https://raw.githubusercontent.com/FurrFett/addon-media/main/<addon>/<file>
+    https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/<addon>/<file>
 
 For example, in a description written in Markdown:
 
-    ![The status window](https://raw.githubusercontent.com/FurrFett/addon-media/main/bar-buddy/01-the-status-window.png)
+    ![The status window](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/bar-buddy/01-the-status-window.png)
 
 Keep a file's name once it is in use, because renaming it breaks every
 description that links to it. To change a picture, replace the file under
