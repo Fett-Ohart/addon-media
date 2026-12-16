@@ -16,6 +16,10 @@
 
 ![Sloshie in a fight](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/01-liquid-bars-in-action.gif)
 
+### Why Sloshie
+
+Sloshie started with **Smooth Experience Bar**, a lovely addon that made an experience bar feel alive and got me wondering what the rest of my bars could look like. I found a few addons that did parts of what I wanted, but none of them were built to cover a whole suite of bars, from health and power to casts, party and bosses. So we set out to build it ourselves, from the ground up, with all our own code and art. Thank you to everyone whose work showed what was possible.
+
 ### Play it on WoW Forever
 
 Sloshie is made for WoW Forever. It needs no setup: install it and your bars turn liquid.
