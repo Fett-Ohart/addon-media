@@ -6,7 +6,7 @@
 **Game version:** WoW Forever
 **Licence:** All Rights Reserved
 **Logo:** logo.png
-**Gallery, in this order:** 01 to 11 in addon-media sloshie/ (also in store/gallery/ here)
+**Gallery, in this order:** 01 to 09 in addon-media sloshie/ (designed cards, like Bar Buddy and Guild Bulletin)
 
 ---
 
@@ -14,7 +14,7 @@
 
 **Sloshie** fills your health, mana and cast bars with a living liquid. It flows to its new level when you're hit, throws a splash out of its end, turns red and boils when you're in trouble, and shows a heal coming in before it lands. It works with **Forever Unit Frames** and with Blizzard's own frames.
 
-![Sloshie in a fight](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/01-liquid-bars-in-action.gif)
+![Liquid bars](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/01-liquid-bars.gif)
 
 ### Why Sloshie
 
@@ -41,7 +41,7 @@ Sloshie is made for WoW Forever. It needs no setup: install it and your bars tur
 
 ### Holy shields
 
-![A holy shield](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/03-holy-shield.gif)
+![Holy shields](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/03-holy-shield.gif)
 
 *   An absorb shield wraps the whole bar in gold holy glass.
 *   Each hit makes it flare and crack a little more, until it bursts into shards when it breaks.
@@ -61,17 +61,13 @@ Sloshie is made for WoW Forever. It needs no setup: install it and your bars tur
 
 ### Your frames
 
-![Your whole screen](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/05-your-whole-screen.png)
+![Cast bars too](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/05-cast-bars.gif)
 
-![Cast bars](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/06-target-casts.gif)
+![Your party](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/06-party-frames.gif)
 
-![Your cast bar](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/07-your-cast-bar.gif)
+![Forever Unit Frames](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/07-forever-unit-frames.gif)
 
-![Party frames](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/08-party-frames.gif)
-
-![Forever Unit Frames](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/09-forever-unit-frames-in-action.gif)
-
-![Forever Unit Frames at low health](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/10-forever-unit-frames-low-health.gif)
+![Low health on Forever Unit Frames](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/08-forever-unit-frames-low-health.gif)
 
 *   Works on Forever Unit Frames and Blizzard's own frames: you, your target, focus, pet, party and boss frames, and your cast bars.
 *   Bars that fill sideways or upright, and the druid's small mana bar in cat and bear form.
@@ -79,7 +75,7 @@ Sloshie is made for WoW Forever. It needs no setup: install it and your bars tur
 
 ### Settings
 
-![Settings](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/11-settings.png)
+![Simple settings](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/09-settings.png)
 
 *   Open with `/sloshie`, or Options > AddOns > Sloshie.
 *   Pick a theme, turn bold effects and the red and gold trails on or off, and choose which bars and frames get the liquid.
