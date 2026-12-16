@@ -8,6 +8,7 @@ One folder per addon:
 - `bar-buddy/`
 - `guild-bulletin/`
 - `free-cats/`
+- `sloshie/`
 
 A new addon gets its own folder, named in lower case with dashes.
 File names are lower case with dashes, and gallery pictures start with a
