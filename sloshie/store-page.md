@@ -64,7 +64,7 @@ Sloshie is made for WoW Forever. It needs no setup: install it and your bars tur
 
 ### Your frames
 
-I built Sloshie from the ground up to work with **Forever Unit Frames**, so if you use it, its bars turn liquid with no setup. If you don't, Sloshie works just as well on Blizzard's own frames.
+I built Sloshie from the ground up to work with **[Forever Unit Frames](https://www.curseforge.com/wow/addons/forever-unit-frames)**, so if you use it, its bars turn liquid with no setup. If you don't, Sloshie works just as well on Blizzard's own frames.
 
 ![Cast bars too](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/05-cast-bars.gif)
 
