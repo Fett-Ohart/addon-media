@@ -18,7 +18,7 @@
 
 ### Why Sloshie
 
-Sloshie started with **Smooth Experience Bar**. It made my XP bar feel alive, and I wanted all my bars to look like that. A few addons did bits of it, but nothing did all of them. So I made it myself, from scratch, with my own code and art.
+Sloshie started with **Smooth Experience Bar**. It made my XP bar feel alive, and I wanted all my bars to look like that. A few addons did bits of it, but nothing did all of them. So I did it myself.
 
 ### Play it on WoW Forever
 
