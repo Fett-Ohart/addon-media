@@ -18,7 +18,7 @@
 
 ### Why Sloshie
 
-I really liked how **Smooth Experience Bar** looked, and I wanted all my bars to look like that. A few addons did bits of it, but nothing did all of them. So I made it myself, from scratch, none of anyone else's code.
+I really liked how **Smooth Experience Bar** looked, and I wanted all my bars to look like that. A few addons did bits of it, but nothing did all of them. So I did it myself.
 
 ### Play it on WoW Forever
 
