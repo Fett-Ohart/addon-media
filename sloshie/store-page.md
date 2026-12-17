@@ -12,13 +12,13 @@
 
 ## Description (paste as Markdown)
 
-**Sloshie** fills your health, mana and cast bars with a living liquid. It flows to its new level when you're hit, throws a splash out of its end, turns red and boils when you're in trouble, and shows a heal coming in before it lands. It works with **Forever Unit Frames** and with Blizzard's own frames.
+**Sloshie** fills your health, mana and cast bars with a living liquid that has real weight. It sloshes to its new level when you're hit, throws a splash out of its end, turns red and boils when you're in trouble, and shows a heal coming in before it lands. It works with **Forever Unit Frames** and with Blizzard's own frames.
 
 ![Liquid bars](https://raw.githubusercontent.com/Fett-Ohart/addon-media/main/sloshie/01-liquid-bars.gif)
 
 ### Why Sloshie
 
-Sloshie started with **Smooth Experience Bar**. It made my XP bar feel alive, and I wanted all my bars to look like that. A few addons did bits of it, but nothing did all of them. So I did it myself.
+I love how **Smooth Experience Bar** makes the XP bar feel alive, and I wanted all my bars to feel like that. A few addons did bits of it, but nothing did all of them. So I made Sloshie myself, from scratch. It shares no code with any other addon.
 
 ### Play it on WoW Forever
 
@@ -26,10 +26,13 @@ Sloshie is made for WoW Forever. It needs no setup: install it and your bars tur
 
 ### Water that moves like water
 
-*   The liquid flows to its new level instead of jumping, with veins and swirls running through it.
-*   Its end runs ahead along the bottom with a rounded nose, like a wave pouring forward. Upright bars have a level surface, like water in a glass.
-*   A hit sends a wave along the end that sloshes back and forth and settles.
-*   Every hit throws a splash in the liquid's own colour. Crits and big hits splash harder.
+*   **It has weight.** When your health drops or rises, the liquid lags as it gets going, sloshes forward as it stops, then rocks back and settles.
+*   **A real liquid top.** Big hits send a wave sloshing from one end of the bar to the other, like water in a tank, before it calms into a slow sway.
+*   **A smooth, glowing edge,** drawn one pixel at a time, that leans while it moves and rests as a soft rounded bulge. Upright bars have a level surface, like water in a glass.
+*   **Alive inside.** Veins rush with the flow and stretch with the edge, the liquid is darker at the back and brighter at the front, and a thin shine catches the light as it moves.
+*   **Froth and drops.** Big pours throw froth ahead of the edge, and a hard swing flings drops off it.
+*   **Splashes.** Every hit throws a splash in the liquid's own colour. Crits and big hits splash harder.
+*   **Each theme has its own thickness:** Glacier, Magma and Crimson are heavy and slow, Starlight is light and lively, and Quicksilver wobbles tight and quick.
 
 ### Low health and the rising tide
 
